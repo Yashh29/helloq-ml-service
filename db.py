@@ -1,6 +1,6 @@
 from pymongo import MongoClient
 
-MONGO_URI = "mongodb+srv://smitpatel1305:Smit2004@cluster0.udla4ro.mongodb.net/"
+MONGO_URI = "ENTER YOUR MONGO URI HERE"
 
 client = MongoClient(MONGO_URI)
 
